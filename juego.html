@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 ¡Feliz Cumpleaños!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 5vw;
+      border-radius: 20px;
+      box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: clamp(1.8em, 5vw, 2.5em);
+      color: #ff4081;
+    }
+
+    p {
+      font-size: clamp(1em, 2.5vw, 1.2em);
+      color: #444;
+      margin-bottom: 20px;
+      text-align: justify;
+      line-height: 1.5em;
+    }
+
+    button {
+      background: #ff4081;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: clamp(0.9em, 2.5vw, 1.1em);
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    button:hover {
+      background: #e91e63;
+      transform: scale(1.1);
+    }
+
+    /* Confeti animado */
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      top: -10px;
+      animation: fall 3s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% {transform: translateY(0) rotate(0deg);}
+      100% {transform: translateY(110vh) rotate(360deg);}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 ¡Feliz Cumpleaños! 🎂</h1>
+    <p>
+      Que todos sus deseos se hagan realidad y que tengas un día lleno de alegría y sorpresas,
+      y si yo se que esto es tardee jajajaj caese caese caese, solo porque si jajaja,
+      amiga Diosito siempre la bendiga, ya casi nos dejamos de ver y ammm ay no jaja, no quiero ,
+      usted como nathaly han sido un lugarcito muy especial y bastante de risas y donde puedo ser yo y da una paz poder serlo ,
+      la aprecio mucho , se le quiere bastante, animos con todo lo que tenga en mente, todo esfuerzo tiene su recompensa,
+      sabe que pues aquie andamos para chingar, pero tambien para las malas, asi que a darle con todo a la vida, y buenooo jaja,
+      sigaaaa creciendo y esforzandoce que usted puede, yo lo se y confio que si , asi queeeeee no se deje achicopalar por cualquier cosa,
+      los problemas tienen solucion, de los errores aprendemos, y de las risas quedan recuerdos,
+      asi que viva como lo es, alguien animada, que jode pero cae bien jajaja . 💖
+    </p>
+  </div>
+
+  <script>
+    // Generar confeti
+    for (let i = 0; i < 50; i++) {
+      let confetti = document.createElement("div");
+      confetti.classList.add("confetti");
+      confetti.style.left = Math.random() * 100 + "vw";
+      confetti.style.backgroundColor = ["#ff4081","#3f51b5","#4caf50","#ffeb3b","#ff9800"][Math.floor(Math.random()*5)];
+      confetti.style.animationDuration = (Math.random()*3 + 2) + "s";
+      confetti.style.width = confetti.style.height = (Math.random() * 8 + 5) + "px";
+      document.body.appendChild(confetti);
+    }
+  </script>
+</body>
+</html>
